@@ -1,4 +1,5 @@
 ## Hi there 👋
+🌱 I’m currently learning the new ways of technology!
 
 <!--
 **iamsrvh/iamsrvh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
